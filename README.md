@@ -24,4 +24,4 @@ Full write-up: [`Capstone_Report_SydneyGreen.pdf`](Capstone_Report_SydneyGreen.p
 - `charts/` — one PNG per business question
 
 ## AI disclosure
-Used Claude as a contributor to double check and verify correct syntax, data, methods used, and appropriate formatting. 
+Used Claude as a contributor to double check and verify correct syntax, data, methods used, and appropriate formatting. Used Google Gemini to look up recommended manners of coding. 
