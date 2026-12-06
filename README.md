@@ -1,9 +1,5 @@
 # ISM2411 Capstone — Retail Sales Analysis
 
-[![Capstone video](insert here)
-
-**Video:** 
-
 Sydney Green · ISM2411 Python for Business · December 2026
 
 ## What it finds (5,000 raw orders, 4,747 after cleaning, $2.03M of 2025 revenue)
