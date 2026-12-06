@@ -3,7 +3,7 @@ __pycache__/
 .DS_Store
 
 # not part of the submission
-capstone_retail.csv
+/capstone_retail.csv
 *.docx
 Capstone Project*.pdf
 Capstone Rubric*.pdf
