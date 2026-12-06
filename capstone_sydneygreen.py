@@ -8,9 +8,12 @@ Business Questions:
   2. How does revenue change month to month across 2025, and is there a seasonal peak?
   3. Which customer segment is most valuable: by total revenue and by revenue per order?
 
-AI Disclosure: [TODO — Sydney: write your own honest disclosure here and in README.md.
-                Claude Code was used to help build this project.]
+AI Disclosure: Used Claude as a contributor to double check and verify correct syntax, 
+data, methods used, and appropriate formatting. Used Google Gemini to look up recommended 
+manners of coding.
+
 """
+
 import os
 import pandas as pd
 import matplotlib.pyplot as plt
