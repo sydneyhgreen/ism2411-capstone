@@ -17,3 +17,7 @@ Full write-up: [`Capstone_Report_SydneyGreen.pdf`](Capstone_Report_SydneyGreen.p
 
 ## AI disclosure
 Used Claude as a contributor to double check and verify correct syntax, data, methods used, and appropriate formatting. Used Google Gemini to look up recommended manners of coding. 
+
+---
+
+<p align="center"><b>▶️ YouTube Link:</b> <a href="https://youtu.be/NZsGPlFF2A0">https://youtu.be/NZsGPlFF2A0</a></p>
