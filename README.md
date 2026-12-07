@@ -20,4 +20,4 @@ Used Claude as a contributor to double check and verify correct syntax, data, me
 
 ---
 
-<p align="center"><b>▶️ YouTube Link:</b> <a href="https://youtu.be/NZsGPlFF2A0">https://youtu.be/NZsGPlFF2A0</a></p>
+<p align="center"><b> YouTube Link:</b> <a href="https://youtu.be/NZsGPlFF2A0">https://youtu.be/NZsGPlFF2A0</a></p>
