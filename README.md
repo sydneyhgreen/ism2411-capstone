@@ -1,6 +1,8 @@
 # ISM2411 Capstone — Retail Sales Analysis
 [![Watch the video](https://img.youtube.com/vi/NZsGPlFF2A0/maxresdefault.jpg)](https://www.youtube.com/watch?v=NZsGPlFF2A0)
 
+<p align="center"><b> YouTube Link in Case the Other One Doesn't Work:</b> <a href="https://youtu.be/NZsGPlFF2A0">https://youtu.be/NZsGPlFF2A0</a></p>
+
 Sydney Green · ISM2411 Python for Business · December 2026
 
 ## What it finds (5,000 raw orders, 4,747 after cleaning, $2.03M of 2025 revenue)
@@ -17,7 +19,3 @@ Full write-up: [`Capstone_Report_SydneyGreen.pdf`](Capstone_Report_SydneyGreen.p
 
 ## AI disclosure
 Used Claude as a contributor to double check and verify correct syntax, data, methods used, and appropriate formatting. Used Google Gemini to look up recommended manners of coding. 
-
----
-
-<p align="center"><b> YouTube Link in Case the Other One Doesn't Work:</b> <a href="https://youtu.be/NZsGPlFF2A0">https://youtu.be/NZsGPlFF2A0</a></p>
