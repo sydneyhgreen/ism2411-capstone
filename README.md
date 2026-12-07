@@ -1,4 +1,5 @@
 # ISM2411 Capstone — Retail Sales Analysis
+[![Watch the video](https://img.youtube.com/vi/NZsGPlFF2A0/maxresdefault.jpg)](https://www.youtube.com/watch?v=NZsGPlFF2A0)
 
 Sydney Green · ISM2411 Python for Business · December 2026
 
